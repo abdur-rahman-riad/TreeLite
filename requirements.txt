@@ -1,7 +1,6 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
 streamlit>=1.40,<2
-torch>=2.1
-numpy>=1.23
-pandas>=1.5
-Pillow>=9.0
-# optional: enables the ONNX fast-path engine
-onnxruntime>=1.16
+torch==2.5.1
+numpy>=1.26,<2.3
+pandas>=2.0,<3
+Pillow>=10,<12

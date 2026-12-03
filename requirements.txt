@@ -1,0 +1,7 @@
+streamlit>=1.40,<2
+torch>=2.1
+numpy>=1.23
+pandas>=1.5
+Pillow>=9.0
+# optional: enables the ONNX fast-path engine
+onnxruntime>=1.16

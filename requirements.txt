@@ -1,6 +1,6 @@
 --extra-index-url https://download.pytorch.org/whl/cpu
 streamlit>=1.40,<2
-torch==2.5.1
-numpy>=1.26,<2.3
-pandas>=2.0,<3
-Pillow>=10,<12
+torch
+numpy
+pandas
+Pillow
